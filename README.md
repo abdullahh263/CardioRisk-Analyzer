@@ -111,8 +111,8 @@ Heart disease remains a leading cause of mortality worldwide. By combining super
 
 ## 👨‍💻 Author
 
-- **Wasif-Sohail55**  
-  [GitHub Profile](https://github.com/Wasif-Sohail55)
+- **Muhammad Abdullah**  
+  [GitHub Profile](https://github.com/abdullahh263)
 
 ---
 
